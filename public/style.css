@@ -1,0 +1,29 @@
+body{
+    background-color:cadetblue;
+}
+
+h1{
+    color:maroon;
+    text-align:center;
+}
+
+.user{
+    font-style:italic;
+    margin-left:20px;
+
+}
+
+.content{
+    margin-left:20px;
+    padding-bottom:10px;
+
+}
+
+.post{
+    background-color:rgb(224, 218, 209);
+
+}
+
+/* a{
+    margin-bottom:20px;
+} */
